@@ -1,0 +1,181 @@
+order_id,order_date,region,sales_channel,product,category,quantity,unit_price,discount_pct
+SALE0001,2025-08-01,East,In-store,Desk,Furniture,3,199.07,0.15
+SALE0002,2025-05-23,North,Online,Notebook,Stationery,2,4.91,0.1
+SALE0003,2025-09-14,East,In-store,Headphones,Accessories,2,70.18,0
+SALE0004,2025-04-11,South,Online,Smartphone,Electronics,3,483.07,0
+SALE0005,2025-07-29,North,In-store,Headphones,Accessories,6,70.16,0
+SALE0006,2025-07-29,East,Online,Notebook,Stationery,4,4.9,0
+SALE0007,2025-07-01,North,In-store,Pen Set,Stationery,3,9.12,0
+SALE0008,2025-07-27,South,Online,Pen Set,Stationery,5,8.59,0
+SALE0009,2025-07-04,North,In-store,Desk,Furniture,1,219.63,0
+SALE0010,2025-11-06,South,In-store,Notebook,Stationery,6,4.85,0.05
+SALE0011,2025-03-29,East,Online,Headphones,Accessories,5,65.81,0.05
+SALE0012,2025-01-05,North,In-store,Headphones,Accessories,1,64.66,0.05
+SALE0013,2025-11-21,North,Online,Office Chair,Furniture,3,149.0,0.1
+SALE0014,2025-11-14,South,In-store,Laptop,Electronics,4,746.68,0.15
+SALE0015,2025-07-20,South,Online,Pen Set,Stationery,3,9.66,0
+SALE0016,2025-01-26,East,In-store,Smartphone,Electronics,3,445.4,0.1
+SALE0017,2025-12-20,East,In-store,Laptop,Electronics,6,777.27,0.1
+SALE0018,2025-10-05,North,Online,Laptop,Electronics,2,723.72,0.05
+SALE0019,2025-03-25,East,Online,Desk,Furniture,6,223.03,0.15
+SALE0020,2025-09-07,South,In-store,Office Chair,Furniture,5,158.14,0
+SALE0021,2025-04-22,South,In-store,Office Chair,Furniture,3,162.93,0.05
+SALE0022,2025-01-15,West,Online,Desk,Furniture,3,225.6,0
+SALE0023,2025-04-29,East,In-store,Desk,Furniture,2,226.74,0
+SALE0024,2025-08-11,East,In-store,Headphones,Accessories,5,60.77,0
+SALE0025,2025-01-06,South,Online,Desk,Furniture,4,208.78,0.15
+SALE0026,2025-10-02,West,In-store,Smartphone,Electronics,1,464.2,0
+SALE0027,2025-08-28,East,In-store,Laptop,Electronics,2,668.37,0
+SALE0028,2025-12-08,North,Online,Desk,Furniture,1,209.05,0.05
+SALE0029,2025-04-15,North,Online,Desk,Furniture,4,211.23,0
+SALE0030,2025-11-29,North,In-store,Pen Set,Stationery,1,8.9,0
+SALE0031,2025-10-04,North,Online,Notebook,Stationery,5,4.81,0.05
+SALE0032,2025-10-06,West,In-store,Headphones,Accessories,1,65.27,0.05
+SALE0033,2025-01-18,East,In-store,Laptop,Electronics,3,675.93,0
+SALE0034,2025-05-05,West,In-store,Desk,Furniture,4,197.39,0
+SALE0035,2025-12-15,West,In-store,Laptop,Electronics,6,685.48,0.05
+SALE0036,2025-04-20,South,In-store,Smartphone,Electronics,1,475.08,0.15
+SALE0037,2025-09-25,South,Online,Office Chair,Furniture,2,157.14,0.05
+SALE0038,2025-05-25,West,Online,Office Chair,Furniture,5,148.46,0
+SALE0039,2025-05-01,West,In-store,Pen Set,Stationery,5,9.37,0.15
+SALE0040,2025-03-07,East,Online,Pen Set,Stationery,4,8.64,0
+SALE0041,2025-01-04,North,In-store,Headphones,Accessories,4,60.6,0
+SALE0042,2025-07-13,South,Online,Desk,Furniture,1,224.48,0
+SALE0043,2025-06-23,West,In-store,Headphones,Accessories,2,69.83,0.05
+SALE0044,2025-07-16,East,Online,Headphones,Accessories,4,60.88,0.05
+SALE0045,2025-04-21,South,In-store,Smartphone,Electronics,6,475.1,0.05
+SALE0046,2025-06-07,West,Online,Laptop,Electronics,3,663.77,0.15
+SALE0047,2025-01-31,East,In-store,Desk,Furniture,4,207.42,0.05
+SALE0048,2025-06-04,West,Online,Notebook,Stationery,4,4.77,0
+SALE0049,2025-07-05,South,Online,Pen Set,Stationery,6,9.49,0
+SALE0050,2025-12-04,South,In-store,Office Chair,Furniture,6,155.02,0
+SALE0051,2025-09-05,West,Online,Desk,Furniture,2,201.12,0.1
+SALE0052,2025-07-21,South,In-store,Pen Set,Stationery,4,8.98,0
+SALE0053,2025-07-17,South,Online,Headphones,Accessories,4,59.92,0
+SALE0054,2025-11-30,West,Online,Office Chair,Furniture,2,154.92,0.05
+SALE0055,2025-03-08,South,Online,Office Chair,Furniture,3,146.24,0
+SALE0056,2025-08-14,North,Online,Headphones,Accessories,3,68.62,0.05
+SALE0057,2025-06-09,West,In-store,Desk,Furniture,5,194.34,0
+SALE0058,2025-10-02,East,Online,Notebook,Stationery,6,4.64,0.05
+SALE0059,2025-06-29,West,Online,Desk,Furniture,5,196.81,0.05
+SALE0060,2025-09-03,West,In-store,Headphones,Accessories,4,63.62,0
+SALE0061,2025-11-04,North,In-store,Laptop,Electronics,5,753.14,0.1
+SALE0062,2025-11-09,North,Online,Laptop,Electronics,6,707.53,0
+SALE0063,2025-08-25,South,Online,Notebook,Stationery,5,5.25,0
+SALE0064,2025-05-18,North,Online,Notebook,Stationery,1,4.71,0
+SALE0065,2025-11-26,East,In-store,Headphones,Accessories,5,63.24,0
+SALE0066,2025-02-15,West,Online,Office Chair,Furniture,6,154.04,0.05
+SALE0067,2025-06-15,West,Online,Desk,Furniture,4,196.33,0.1
+SALE0068,2025-11-08,North,Online,Headphones,Accessories,1,66.84,0
+SALE0069,2025-03-20,South,In-store,Pen Set,Stationery,6,8.88,0
+SALE0070,2025-07-15,North,In-store,Laptop,Electronics,5,709.64,0.05
+SALE0071,2025-05-03,West,Online,Desk,Furniture,6,200.66,0.05
+SALE0072,2025-04-29,East,In-store,Pen Set,Stationery,3,9.42,0
+SALE0073,2025-02-20,South,In-store,Desk,Furniture,2,207.98,0.05
+SALE0074,2025-08-12,North,Online,Pen Set,Stationery,1,8.64,0.05
+SALE0075,2025-05-14,East,In-store,Laptop,Electronics,4,743.76,0.15
+SALE0076,2025-09-24,North,Online,Desk,Furniture,6,211.39,0.05
+SALE0077,2025-10-31,East,Online,Notebook,Stationery,3,5.07,0.05
+SALE0078,2025-05-03,East,In-store,Desk,Furniture,4,196.92,0
+SALE0079,2025-08-21,South,In-store,Smartphone,Electronics,5,442.16,0
+SALE0080,2025-07-15,West,In-store,Smartphone,Electronics,1,463.09,0
+SALE0081,2025-12-31,North,In-store,Smartphone,Electronics,3,453.12,0
+SALE0082,2025-12-25,East,In-store,Office Chair,Furniture,6,160.68,0.1
+SALE0083,2025-02-15,South,Online,Office Chair,Furniture,2,154.96,0.05
+SALE0084,2025-05-13,East,In-store,Laptop,Electronics,4,692.46,0.1
+SALE0085,2025-08-20,East,Online,Laptop,Electronics,5,686.85,0
+SALE0086,2025-07-03,North,Online,Laptop,Electronics,2,703.22,0.05
+SALE0087,2025-04-18,South,Online,Smartphone,Electronics,5,516.77,0.15
+SALE0088,2025-09-08,North,In-store,Laptop,Electronics,4,710.2,0.15
+SALE0089,2025-08-27,North,Online,Desk,Furniture,1,195.33,0
+SALE0090,2025-10-24,West,Online,Headphones,Accessories,2,68.37,0
+SALE0091,2025-06-20,South,In-store,Pen Set,Stationery,3,8.98,0.15
+SALE0092,2025-05-31,West,Online,Office Chair,Furniture,2,156.66,0.1
+SALE0093,2025-08-26,East,Online,Headphones,Accessories,6,67.8,0.15
+SALE0094,2025-06-19,South,In-store,Notebook,Stationery,1,4.6,0.05
+SALE0095,2025-02-21,North,In-store,Pen Set,Stationery,5,8.44,0
+SALE0096,2025-07-09,South,In-store,Laptop,Electronics,5,717.14,0
+SALE0097,2025-08-14,West,Online,Pen Set,Stationery,5,8.61,0.1
+SALE0098,2025-05-03,South,Online,Laptop,Electronics,4,729.4,0.1
+SALE0099,2025-10-30,East,Online,Headphones,Accessories,3,64.48,0.05
+SALE0100,2025-05-16,East,Online,Pen Set,Stationery,6,9.49,0.05
+SALE0101,2025-07-18,North,Online,Office Chair,Furniture,4,167.17,0.05
+SALE0102,2025-04-19,North,In-store,Laptop,Electronics,3,676.45,0.05
+SALE0103,2025-09-19,East,In-store,Headphones,Accessories,6,62.17,0
+SALE0104,2025-09-12,North,In-store,Laptop,Electronics,1,707.79,0.05
+SALE0105,2025-11-11,South,In-store,Pen Set,Stationery,3,9.6,0.05
+SALE0106,2025-09-30,North,Online,Desk,Furniture,3,225.14,0.05
+SALE0107,2025-12-26,South,Online,Laptop,Electronics,6,713.82,0.05
+SALE0108,2025-02-15,East,Online,Pen Set,Stationery,2,8.71,0.05
+SALE0109,2025-04-19,North,In-store,Desk,Furniture,4,196.41,0.15
+SALE0110,2025-11-22,West,Online,Headphones,Accessories,5,61.41,0
+SALE0111,2025-12-20,South,In-store,Desk,Furniture,5,214.99,0.05
+SALE0112,2025-03-26,North,Online,Laptop,Electronics,2,685.71,0
+SALE0113,2025-09-24,East,In-store,Headphones,Accessories,1,60.5,0.1
+SALE0114,2025-08-20,South,Online,Desk,Furniture,6,218.59,0.1
+SALE0115,2025-12-22,North,In-store,Office Chair,Furniture,4,147.49,0
+SALE0116,2025-01-13,East,In-store,Laptop,Electronics,5,756.52,0
+SALE0117,2025-12-16,South,In-store,Smartphone,Electronics,6,498.8,0
+SALE0118,2025-05-18,South,Online,Pen Set,Stationery,3,9.66,0.05
+SALE0119,2025-12-07,South,In-store,Desk,Furniture,1,196.13,0.1
+SALE0120,2025-11-19,West,In-store,Headphones,Accessories,3,65.9,0.15
+SALE0121,2025-05-08,South,In-store,Notebook,Stationery,3,5.36,0.05
+SALE0122,2025-04-10,West,In-store,Smartphone,Electronics,2,462.1,0
+SALE0123,2025-06-24,East,In-store,Smartphone,Electronics,4,470.11,0.15
+SALE0124,2025-05-21,South,Online,Office Chair,Furniture,1,157.93,0.15
+SALE0125,2025-07-28,East,Online,Desk,Furniture,2,204.16,0.1
+SALE0126,2025-05-07,South,Online,Laptop,Electronics,6,687.19,0
+SALE0127,2025-09-22,West,In-store,Laptop,Electronics,6,773.38,0
+SALE0128,2025-03-07,South,In-store,Smartphone,Electronics,3,443.32,0
+SALE0129,2025-08-01,North,In-store,Headphones,Accessories,3,60.62,0.05
+SALE0130,2025-05-03,South,In-store,Headphones,Accessories,2,67.12,0.1
+SALE0131,2025-01-29,South,In-store,Laptop,Electronics,6,668.54,0
+SALE0132,2025-02-03,East,In-store,Desk,Furniture,6,198.89,0.15
+SALE0133,2025-07-01,East,Online,Headphones,Accessories,1,64.32,0.15
+SALE0134,2025-03-31,North,In-store,Notebook,Stationery,2,4.71,0
+SALE0135,2025-11-20,North,In-store,Smartphone,Electronics,4,501.85,0
+SALE0136,2025-06-18,North,Online,Laptop,Electronics,1,664.9,0
+SALE0137,2025-03-15,North,In-store,Desk,Furniture,6,200.09,0.15
+SALE0138,2025-01-16,North,In-store,Notebook,Stationery,5,5.36,0
+SALE0139,2025-03-15,West,Online,Pen Set,Stationery,5,8.36,0.05
+SALE0140,2025-04-27,East,Online,Pen Set,Stationery,3,9.54,0.1
+SALE0141,2025-11-21,South,Online,Pen Set,Stationery,2,8.93,0
+SALE0142,2025-08-22,West,In-store,Office Chair,Furniture,1,159.44,0
+SALE0143,2025-07-23,South,In-store,Notebook,Stationery,3,4.7,0
+SALE0144,2025-12-23,South,Online,Smartphone,Electronics,4,453.8,0
+SALE0145,2025-03-12,South,In-store,Pen Set,Stationery,3,9.4,0.05
+SALE0146,2025-11-17,East,Online,Office Chair,Furniture,6,149.07,0.1
+SALE0147,2025-10-07,South,Online,Headphones,Accessories,5,60.63,0
+SALE0148,2025-10-23,East,In-store,Desk,Furniture,6,209.93,0.1
+SALE0149,2025-01-30,South,In-store,Smartphone,Electronics,1,478.42,0
+SALE0150,2025-05-28,West,Online,Laptop,Electronics,6,697.72,0
+SALE0151,2025-08-24,South,Online,Desk,Furniture,5,210.84,0.05
+SALE0152,2025-01-08,East,In-store,Headphones,Accessories,4,66.52,0
+SALE0153,2025-06-07,West,In-store,Pen Set,Stationery,5,9.45,0
+SALE0154,2025-05-09,South,Online,Smartphone,Electronics,4,480.44,0
+SALE0155,2025-06-12,North,Online,Smartphone,Electronics,3,454.3,0
+SALE0156,2025-09-26,East,In-store,Headphones,Accessories,5,66.9,0
+SALE0157,2025-04-17,West,Online,Notebook,Stationery,4,4.6,0.1
+SALE0158,2025-10-11,East,In-store,Office Chair,Furniture,4,146.23,0.1
+SALE0159,2025-09-01,East,Online,Headphones,Accessories,3,62.38,0.15
+SALE0160,2025-01-28,North,In-store,Desk,Furniture,4,223.74,0.05
+SALE0161,2025-04-12,East,In-store,Desk,Furniture,2,207.73,0.15
+SALE0162,2025-04-23,West,Online,Pen Set,Stationery,6,9.63,0
+SALE0163,2025-12-16,West,Online,Smartphone,Electronics,1,478.08,0.05
+SALE0164,2025-03-30,East,In-store,Notebook,Stationery,5,5.29,0
+SALE0165,2025-12-09,North,Online,Office Chair,Furniture,5,152.27,0.05
+SALE0166,2025-03-17,South,In-store,Pen Set,Stationery,4,9.51,0
+SALE0167,2025-05-19,West,In-store,Laptop,Electronics,1,710.17,0
+SALE0168,2025-04-27,East,Online,Headphones,Accessories,1,68.21,0.15
+SALE0169,2025-10-22,West,In-store,Headphones,Accessories,6,67.88,0
+SALE0170,2025-08-02,West,Online,Desk,Furniture,6,202.98,0.05
+SALE0171,2025-01-09,South,In-store,Laptop,Electronics,1,690.91,0.05
+SALE0172,2025-10-28,West,In-store,Headphones,Accessories,4,61.0,0
+SALE0173,2025-01-26,North,Online,Smartphone,Electronics,3,473.2,0.1
+SALE0174,2025-10-25,West,In-store,Laptop,Electronics,4,697.13,0.15
+SALE0175,2025-10-10,East,In-store,Desk,Furniture,4,224.9,0.05
+SALE0176,2025-08-09,West,In-store,Headphones,Accessories,3,69.65,0
+SALE0177,2025-11-18,East,Online,Pen Set,Stationery,2,8.95,0.15
+SALE0178,2025-07-31,West,Online,Laptop,Electronics,6,680.74,0
+SALE0179,2025-06-20,East,In-store,Smartphone,Electronics,5,501.05,0
+SALE0180,2025-08-10,East,In-store,Office Chair,Furniture,4,146.67,0
